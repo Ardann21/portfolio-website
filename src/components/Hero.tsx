@@ -90,7 +90,6 @@ export function Hero() {
            canvasRef.current.height = window.innerHeight * dpr;
            
            const ctx = canvasRef.current.getContext('2d');
-           if (ctx) ctx.scale(dpr, dpr);
            // Restore apparent scale with css
            canvasRef.current.style.width = `${window.innerWidth}px`;
            canvasRef.current.style.height = `${window.innerHeight}px`;
